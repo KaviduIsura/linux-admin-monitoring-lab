@@ -141,3 +141,51 @@ Test with a lower threshold:
 ---
 
 This project was developed as a practical Linux system administration and monitoring learning lab.
+
+---
+
+## Project Documentation
+
+Detailed documentation is available below.
+
+| Document | Description |
+|---|---|
+| [System Architecture](docs/architecture.md) | System architecture diagram, components and network communication |
+| [Installation and Setup](docs/setup-guide.md) | Ubuntu Server, Docker and Zabbix installation |
+| [Zabbix Monitoring](docs/zabbix-monitoring.md) | Host configuration, monitoring and troubleshooting |
+| [Backup and Restore](docs/backup-and-restore.md) | Automated backups, restoration and retention |
+| [Disk Monitoring](docs/disk-monitoring.md) | Disk utilization alerts, logging and Cron scheduling |
+
+## Automation Schedule
+
+| Task | Schedule |
+|---|---|
+| Disk usage monitoring | Every 15 minutes |
+| Project backup | Daily at 1:00 AM (Asia/Colombo) |
+
+## Testing and Validation
+
+The project includes practical testing of:
+
+- Zabbix agent availability and communication.
+- Linux CPU, memory and filesystem monitoring.
+- Backup archive creation and verification.
+- Backup restoration in a separate test directory.
+- Automatic backup retention.
+- Disk usage alert generation.
+- Cron-based scheduled execution.
+
+## Security
+
+- Environment variables and database passwords are excluded from Git.
+- Backup archives and log files are excluded from Git.
+- Backup directories use restricted file permissions.
+- Zabbix services run in Docker containers.
+
+## Author
+
+**Kavidu Isura Wijethunga**
+
+- Portfolio: [kaviduisura.me](https://www.kaviduisura.me/)
+- GitHub: [KaviduIsura](https://github.com/KaviduIsura)
+- LinkedIn: [kaviduisura](https://www.linkedin.com/in/kaviduisura)
