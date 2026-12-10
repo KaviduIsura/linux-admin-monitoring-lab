@@ -1,0 +1,15 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+zabbix/.env
+
+# Logs
+*.log
+
+# Backup archives
+*.tar.gz
+
+# Temporary files
+*.tmp
+*.swp
